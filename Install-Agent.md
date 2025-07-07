@@ -8,13 +8,13 @@ _start_ it with
 **_or use_**
 `AssetManager_Service.exe --install --tag=XXXXXXXXX --start`
 
-> Danke
+> Thanks
 
 -----
 
 ### Install Linux Service
-`sudo apt install [asset-monitor-service_1.0.0_amd64.deb](https://github.com/XYZ-HCPSMW/TechTracer_Publish/releases/download/V-1.0.0.0/asset-monitor-service_1.0.0_amd64.deb)`
-
+`sudo apt install .\asset-monitor-service_1.0.0_amd64.deb`
+sudo nano \etc\asset-monitor-service\config.json
 -----
 ### **Please Report BUGs**
 -----
