@@ -10,11 +10,8 @@ _start_ it with
 
 > Thanks
 
------
 
 ### Install Linux Service
+
 `sudo apt install .\asset-monitor-service_1.0.0_amd64.deb`
-sudo nano \etc\asset-monitor-service\config.json
------
-### **Please Report BUGs**
------
+`sudo nano \etc\asset-monitor-service\config.json`
